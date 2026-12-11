@@ -1,0 +1,9 @@
+pipeline,platform_analog,format,size_bytes,size_pct_of_orig,jpeg_dqt_mean,exif_survived,c2pa_survived,sha256_match,mean_error,localized_anomaly_score,hot_area_pct
+Original (raw export),Direct camera / AI studio file,JPEG,195800,100.0,5.77,Yes,Yes,Yes,0.75,2.58,2.61
+"JPEG Q92 (EXIF kept, non-C2PA editor)",Standard editor save without JUMBF preservation,JPEG,154703,79.0,9.25,Yes,No,No,0.8,2.37,1.88
+JPEG Q80 (metadata stripped),WhatsApp HD / X / iMessage-class re-encode,JPEG,101990,52.1,23.08,No,No,No,0.49,2.68,2.01
+JPEG Q68 (metadata stripped),WhatsApp Standard / Instagram / Marketplace chat class,JPEG,62618,32.0,36.91,No,No,No,0.44,2.67,1.56
+JPEG Q50 (heavy re-compression),Repeated social forwards / aggressive chat CDN,JPEG,48471,24.8,57.62,No,No,No,0.42,2.72,1.56
+WebP Q75 (metadata stripped),Modern web CDN / messaging WebP transcode,WEBP,52514,26.8,N/A,No,No,No,1.49,1.71,3.24
+PNG re-render (screenshot),iPhone / Android / Desktop screen capture,PNG,650493,332.2,N/A,No,No,No,0.75,2.58,2.61
+90% Crop + JPEG Q75 (stripped),Cropped screenshot / reframed marketplace upload,JPEG,64983,33.2,29.03,No,No,No,0.76,2.67,2.05

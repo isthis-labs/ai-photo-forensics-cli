@@ -1,0 +1,57 @@
+sample,category,transform,format,dimensions,size_bytes,size_pct_of_hosted,jpeg_dqt_mean,mean_error,localized_anomaly_score,hot_area_pct,risk_band,sha256_prefix
+home-camera-orig.jpg,Authentic unedited camera macro,original_hosted,JPEG,840x560,124359,100.0,9.25,0.84,2.31,2.28,Low,efe6b99d7709d2e3
+home-camera-orig.jpg,Authentic unedited camera macro,jpeg_q80,JPEG,840x560,71941,57.8,23.08,0.3,2.1,1.21,Low,3247a06c095e955f
+home-camera-orig.jpg,Authentic unedited camera macro,jpeg_q68,JPEG,840x560,58195,46.8,36.91,0.41,2.28,1.49,Low,8be27ff57b712461
+home-camera-orig.jpg,Authentic unedited camera macro,jpeg_q50,JPEG,840x560,43508,35.0,57.62,0.35,2.04,1.69,Low,2323c902e6c2be39
+home-camera-orig.jpg,Authentic unedited camera macro,webp_q75,WEBP,840x560,47848,38.5,N/A,1.41,2.03,3.79,Low,be4dd62f3757de19
+home-camera-orig.jpg,Authentic unedited camera macro,png_screenshot,PNG,840x560,618117,497.0,N/A,0.84,2.31,2.28,Low,65ee93215ec6e6d6
+home-camera-orig.jpg,Authentic unedited camera macro,crop90_q75,JPEG,758x506,54030,43.4,29.03,0.6,2.08,2.26,Low,5f4c3139c1cbfabe
+home-social-photo.jpg,Authentic real photo (social screenshot),original_hosted,JPEG,840x560,99794,100.0,36.91,0.82,2.43,2.49,Low,2116b8dc69e73a10
+home-social-photo.jpg,Authentic real photo (social screenshot),jpeg_q80,JPEG,840x560,124559,124.8,23.08,0.63,2.71,1.07,Low,1a192905593e59e1
+home-social-photo.jpg,Authentic real photo (social screenshot),jpeg_q68,JPEG,840x560,99804,100.0,36.91,0.81,2.36,2.35,Low,ce92d8f105eb74e6
+home-social-photo.jpg,Authentic real photo (social screenshot),jpeg_q50,JPEG,840x560,88381,88.6,57.62,0.88,2.9,1.72,Low,6198f977d46c08df
+home-social-photo.jpg,Authentic real photo (social screenshot),webp_q75,WEBP,840x560,87634,87.8,N/A,1.79,1.87,3.27,Low,39a7e6d51b8c2815
+home-social-photo.jpg,Authentic real photo (social screenshot),png_screenshot,PNG,840x560,896483,898.3,N/A,0.82,2.43,2.49,Low,a34d0f49a1bb00b2
+home-social-photo.jpg,Authentic real photo (social screenshot),crop90_q75,JPEG,758x506,95209,95.4,29.03,1.17,1.92,3.44,Low,7f77e7e9f90bdde9
+nb3-candid-real.jpg,Authentic golden-hour portrait,original_hosted,JPEG,840x560,67698,100.0,13.81,0.54,2.23,2.01,Low,84a580c28f792030
+nb3-candid-real.jpg,Authentic golden-hour portrait,jpeg_q80,JPEG,840x560,58828,86.9,23.08,0.48,1.82,1.84,Low,b03e8fa25a3196ab
+nb3-candid-real.jpg,Authentic golden-hour portrait,jpeg_q68,JPEG,840x560,35733,52.8,36.91,0.42,2.11,2.03,Low,78758995178a93b0
+nb3-candid-real.jpg,Authentic golden-hour portrait,jpeg_q50,JPEG,840x560,27705,40.9,57.62,0.4,2.25,1.92,Low,daef200e4b82f392
+nb3-candid-real.jpg,Authentic golden-hour portrait,webp_q75,WEBP,840x560,22686,33.5,N/A,0.77,2.45,2.44,Low,48dc62a7f0402f43
+nb3-candid-real.jpg,Authentic golden-hour portrait,png_screenshot,PNG,840x560,447540,661.1,N/A,0.54,2.23,2.01,Low,91d09812108ae9bc
+nb3-candid-real.jpg,Authentic golden-hour portrait,crop90_q75,JPEG,758x506,37574,55.5,29.03,0.53,2.71,2.06,Low,4c03c6fa7bdbca0e
+nb3-candid-ai.jpg,Full-frame AI (gemini-nano-banana-3),original_hosted,JPEG,840x560,140005,100.0,13.81,0.94,2.88,2.28,Low,98c00412ad932d8a
+nb3-candid-ai.jpg,Full-frame AI (gemini-nano-banana-3),jpeg_q80,JPEG,840x560,121160,86.5,23.08,0.69,2.26,0.81,Low,668fb0ad93efab89
+nb3-candid-ai.jpg,Full-frame AI (gemini-nano-banana-3),jpeg_q68,JPEG,840x560,80336,57.4,36.91,0.66,2.4,1.15,Low,f8ffac08ab7ff282
+nb3-candid-ai.jpg,Full-frame AI (gemini-nano-banana-3),jpeg_q50,JPEG,840x560,62908,44.9,57.62,0.62,2.1,1.0,Low,b411017b4a7d5a43
+nb3-candid-ai.jpg,Full-frame AI (gemini-nano-banana-3),webp_q75,WEBP,840x560,75222,53.7,N/A,1.7,2.25,2.76,Low,164aa7972df3105d
+nb3-candid-ai.jpg,Full-frame AI (gemini-nano-banana-3),png_screenshot,PNG,840x560,830155,592.9,N/A,0.94,2.88,2.28,Low,c7c2a6df05a06388
+nb3-candid-ai.jpg,Full-frame AI (gemini-nano-banana-3),crop90_q75,JPEG,758x506,76362,54.5,29.03,0.88,3.98,2.37,Elevated,2a79d5efec6c5d2b
+nb3-watch-real.jpg,Authentic studio product photo (intact),original_hosted,JPEG,840x560,120814,100.0,13.81,0.83,2.32,2.14,Low,d1e12022d0a66e8d
+nb3-watch-real.jpg,Authentic studio product photo (intact),jpeg_q80,JPEG,840x560,105971,87.7,23.08,0.52,2.77,1.43,Low,b297492d4122b6c8
+nb3-watch-real.jpg,Authentic studio product photo (intact),jpeg_q68,JPEG,840x560,61185,50.6,36.91,0.44,2.72,1.79,Low,953f32e329422324
+nb3-watch-real.jpg,Authentic studio product photo (intact),jpeg_q50,JPEG,840x560,46320,38.3,57.62,0.41,2.68,1.63,Low,a686c1a5d3574431
+nb3-watch-real.jpg,Authentic studio product photo (intact),webp_q75,WEBP,840x560,54152,44.8,N/A,1.47,1.88,3.18,Low,83ff6234d2452742
+nb3-watch-real.jpg,Authentic studio product photo (intact),png_screenshot,PNG,840x560,657597,544.3,N/A,0.83,2.32,2.14,Low,f0260cc745f81ae8
+nb3-watch-real.jpg,Authentic studio product photo (intact),crop90_q75,JPEG,758x506,65203,54.0,29.03,0.79,2.66,2.48,Low,602cb384b51b0583
+nb3-watch-ai.jpg,Real photo + AI spot-edited watch crack,original_hosted,JPEG,840x560,120620,100.0,13.81,0.8,2.2,3.27,Low,a596eee1b41bb7bb
+nb3-watch-ai.jpg,Real photo + AI spot-edited watch crack,jpeg_q80,JPEG,840x560,106211,88.1,23.08,0.51,2.7,1.14,Low,fb2d0df9c427e889
+nb3-watch-ai.jpg,Real photo + AI spot-edited watch crack,jpeg_q68,JPEG,840x560,61930,51.3,36.91,0.44,2.61,1.6,Low,1455b0e12171c29b
+nb3-watch-ai.jpg,Real photo + AI spot-edited watch crack,jpeg_q50,JPEG,840x560,46937,38.9,57.62,0.41,2.79,2.63,Low,d735470288b23564
+nb3-watch-ai.jpg,Real photo + AI spot-edited watch crack,webp_q75,WEBP,840x560,53810,44.6,N/A,1.5,1.69,3.38,Low,7b21519742a812d4
+nb3-watch-ai.jpg,Real photo + AI spot-edited watch crack,png_screenshot,PNG,840x560,661156,548.1,N/A,0.8,2.2,3.27,Low,825fbb7fc79984f5
+nb3-watch-ai.jpg,Real photo + AI spot-edited watch crack,crop90_q75,JPEG,758x506,65583,54.4,29.03,0.78,2.63,2.22,Low,9c3b2112b9168eee
+nb3-car-real.jpg,Authentic street vehicle door (intact),original_hosted,JPEG,840x560,105459,100.0,13.81,0.69,3.81,2.54,Elevated,103241299bcf538d
+nb3-car-real.jpg,Authentic street vehicle door (intact),jpeg_q80,JPEG,840x560,92996,88.2,23.08,0.48,2.6,1.31,Low,48c6c98485d0038a
+nb3-car-real.jpg,Authentic street vehicle door (intact),jpeg_q68,JPEG,840x560,57159,54.2,36.91,0.44,3.15,2.17,Low,4e973081dcdb84d2
+nb3-car-real.jpg,Authentic street vehicle door (intact),jpeg_q50,JPEG,840x560,44314,42.0,57.62,0.41,2.72,1.62,Low,83a413e0965a80a6
+nb3-car-real.jpg,Authentic street vehicle door (intact),webp_q75,WEBP,840x560,46484,44.1,N/A,1.27,3.2,3.51,Low,014410ac07e78d8f
+nb3-car-real.jpg,Authentic street vehicle door (intact),png_screenshot,PNG,840x560,576066,546.2,N/A,0.69,3.81,2.54,Elevated,d7ca9d3cc289a0a0
+nb3-car-real.jpg,Authentic street vehicle door (intact),crop90_q75,JPEG,758x506,58118,55.1,29.03,0.66,3.18,2.59,Low,aec00e26f3a3344e
+nb3-car-ai.jpg,Real photo + AI spot-edited door scratches,original_hosted,JPEG,840x560,107518,100.0,13.81,0.7,4.11,2.6,Elevated,09b706de5981cc59
+nb3-car-ai.jpg,Real photo + AI spot-edited door scratches,jpeg_q80,JPEG,840x560,94569,88.0,23.08,0.49,2.44,1.41,Low,fd78e60da14039a8
+nb3-car-ai.jpg,Real photo + AI spot-edited door scratches,jpeg_q68,JPEG,840x560,58929,54.8,36.91,0.46,2.87,2.4,Low,cc9b8e43c7cafc63
+nb3-car-ai.jpg,Real photo + AI spot-edited door scratches,jpeg_q50,JPEG,840x560,45555,42.4,57.62,0.43,3.36,1.85,Elevated,ad72f4d3b44f2b90
+nb3-car-ai.jpg,Real photo + AI spot-edited door scratches,webp_q75,WEBP,840x560,47602,44.3,N/A,1.31,3.34,2.99,Elevated,f327c74074cf7e3f
+nb3-car-ai.jpg,Real photo + AI spot-edited door scratches,png_screenshot,PNG,840x560,587952,546.8,N/A,0.7,4.11,2.6,Elevated,adab8a0b79eecbd0
+nb3-car-ai.jpg,Real photo + AI spot-edited door scratches,crop90_q75,JPEG,758x506,59694,55.5,29.03,0.68,3.05,2.75,Low,36344c8156c8318f
